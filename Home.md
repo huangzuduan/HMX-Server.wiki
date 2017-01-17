@@ -38,7 +38,7 @@ HMX-Server分步式服务器框架，主要分为网关、登录、世界、场�
    1. Client/ 测试客户端
    2. DBServer/ 数据库处理服
    3. dependence/ 第三方依赖库
-   4. FlatServer/ 平台方案服（跨平台转发协议用）
+   4. FlatServer/ 平台方案服（跨平台转发协议用，暂未实现）
    5. GameServer/ 场景服务器
    6. GatewayServer/ 网关服务器
    7. HelpTools/ 工具项目（用于生成数据、处理数据辅助开发用）
@@ -48,9 +48,9 @@ HMX-Server分步式服务器框架，主要分为网关、登录、世界、场�
    11. LibProtocol/ Protocol协议类目录
    12. LibSrvcore/ 本项目共用类库
    13. LoginServer/ 登录服务器
-   14. LogServer/ 日志服务器（未实现）
-   15. MQServer/ 消息队列服务器（还未实现、用于处理外部延时事件，用于持久例事件处理）
-   16. ShiftServer/ 区域管理服务器（未现实）
+   14. LogServer/ 日志服务器（暂未实现）
+   15. MQServer/ 消息队列服务器（用于处理外部延时事件，用于持久例事件处理，暂未实现）
+   16. ShiftServer/ 区域管理服务器（暂未实现）
    17. sql/ 数据库更新记录目录
    18. WorldServer/ 世界服务器
 4. vc14/ 这个是用cmake 生成的文件目录（名字自定）
