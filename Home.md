@@ -72,4 +72,9 @@ HMX-Server分步式服务器框架，主要分为网关、登录、世界、场�
                                  \           /
                                     网关服
 
+# NetSerivce.cpp 总管理器文件
+1. 聚合了大部分该服务器的管理类，所有资源都需要从NetSerivce中获得，这样做的目的是将资源都聚合在一起，提供统一接口，方便记忆与管理，比如：你所找要的资源->NetSerivces实例对象->get各个资源类->get所需要的资源
+2. NetSerivce也包括了main函数，启动程序的入口
+3. serivces.xml配置文件以WorldServer/目录下的为准，当重新编译WorldServer时，会自动将它拷贝到Bin/Debug和vs项目运行/ 下
+
  
