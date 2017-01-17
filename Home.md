@@ -11,7 +11,7 @@ HMX-Server分步式服务器框架，主要分为网关、登录、世界、场�
 5. 在vs中启动Client.exe或在Bin/Debug/双击Client.exe启动客户端进行测试
 
 ***
-### 运行示例图
+# 运行示例图
 
 **世界服启动**
 ![世界服启动](https://github.com/huangzuduan/HMX-Server/blob/master/Pics/ws.png?raw=true)
@@ -30,3 +30,46 @@ HMX-Server分步式服务器框架，主要分为网关、登录、世界、场�
 
 **客户端**
 ![客户端](https://github.com/huangzuduan/HMX-Server/blob/master/Pics/client.png?raw=true)
+
+# 目录介绍
+1. Bin/Debug/ 编译存放目录
+2. Resource/ 配置及资源目录
+3. Source/ 源代码文件
+   1. Client/ 测试客户端
+   2. DBServer/ 数据库处理服
+   3. dependence/ 第三方依赖库
+   4. FlatServer/ 平台方案服（跨平台转发协议用）
+   5. GameServer/ 场景服务器
+   6. GatewayServer/ 网关服务器
+   7. HelpTools/ 工具项目（用于生成数据、处理数据辅助开发用）
+   8. Include/ 共用引入文件
+   9. LibNetMysql/ Mysql数据库封装类库
+   10. LibNetSocket/ Socket封装类库
+   11. LibProtocol/ Protocol协议类目录
+   12. LibSrvcore/ 本项目共用类库
+   13. LoginServer/ 登录服务器
+   14. LogServer/ 日志服务器（未实现）
+   15. MQServer/ 消息队列服务器（还未实现、用于处理外部延时事件，用于持久例事件处理）
+   16. ShiftServer/ 区域管理服务器（未现实）
+   17. sql/ 数据库更新记录目录
+   18. WorldServer/ 世界服务器
+4. vc14/ 这个是用cmake 生成的文件目录（名字自定）
+
+# 服务器层级介绍
+1.                             平台服
+                                  |
+                               /      \
+                           区域服1   区域服2
+                              |
+                            /    \    
+                         世界服1  世界服N
+                         / | \  \
+                        /  |  \  \
+                       /   |   \  \
+                   场景服1 场景服N <-> 数据服 <->登录服 
+                       \   \           -          /
+                           \                    /
+                                 \           /
+                                    网关服
+
+ 
